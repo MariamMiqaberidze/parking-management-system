@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">P</div>
+            <div>
+                <h1>Parking Management</h1>
+                <p>Smart parking control system</p>
+            </div>
+        </div>
+        <span class="status-badge">System Online</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Parking Dashboard</h2>
+            <p>Manage your parking spaces and vehicles.</p>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">P</div>
+                <p>Total Spaces</p>
+                <h2 id="totalSpaces">20</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Available Spaces</p>
+                <h2 id="availableSpaces">20</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">●</div>
+                <p>Occupied Spaces</p>
+                <h2 id="occupiedSpaces">0</h2>
+            </div>
+
+        </section>
+
+        <section class="parking-section">
+
+            <div class="panel">
+                <h2>Add a Vehicle</h2>
+                <p class="description">Enter the vehicle registration number.</p>
+
+                <form id="addCarForm">
+                    <label for="carNumber">Vehicle Number</label>
+                    <input
+                        type="text"
+                        id="carNumber"
+                        placeholder="Example: AA-123-BB"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" class="add-button">
+                        Add Vehicle
+                    </button>
+                </form>
+            </div>
+
+            <div class="panel">
+                <h2>Remove a Vehicle</h2>
+                <p class="description">Enter the vehicle number to remove it.</p>
+
+                <form id="removeCarForm">
+                    <label for="removeCarNumber">Vehicle Number</label>
+                    <input
+                        type="text"
+                        id="removeCarNumber"
+                        placeholder="Enter vehicle number"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" class="remove-button">
+                        Remove Vehicle
+                    </button>
+                </form>
+            </div>
+
+        </section>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+
+        <section class="panel cars-panel">
+            <div class="cars-header">
+                <div>
+                    <h2>Parked Vehicles</h2>
+                    <p class="description">Currently registered vehicles</p>
+                </div>
+
+                <span class="count-badge" id="carsCount">0 Vehicles</span>
+            </div>
+
+            <ul id="carsList" class="cars-list"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                No vehicles parked yet.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Parking Management System | Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+</body>
+</html>
+
